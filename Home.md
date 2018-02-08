@@ -3,10 +3,10 @@ Welcome to the TrafficSim wiki!
 Phase 1[COMPLETE]:
 Create a visualizer for cars and roads.
 
-Phase 2[IN PROGRESS]:
+Phase 2[COMPLETE]:
 Limit cars to roads so they don't go outside of road borders
 
-Phase 3:
+Phase 3[IN PROGRESS]:
 Implement collision time to prevent collisions with other cars
 
 Phase 4:
