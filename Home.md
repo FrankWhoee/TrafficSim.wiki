@@ -1,19 +1,22 @@
-Welcome to the TrafficSim wiki!
+# Welcome to the TrafficSim wiki!
 
-Phase 1[COMPLETE]:
+## Phase 1[COMPLETE]:
 Create a visualizer for cars and roads.
 
-Phase 2[COMPLETE]:
+## Phase 2[COMPLETE]:
 Limit cars to roads so they don't go outside of road borders
 
-Phase 3[IN PROGRESS]:
+## Phase 3[COMPLETE]:
 Implement collision time to prevent collisions with other cars
 
-Phase 4:
+## Phase 4[IN PROGRESS]:
+Add traffic lights.
+
+## Phase 5:
 Code life-like behaviours to cars to simulate traffic
 
-Phase 5:
+## Phase 6:
 Identify current day traffic problems
 
-Phase 6:
+## Phase 7:
 Try Neural Networks to solve this problem.
