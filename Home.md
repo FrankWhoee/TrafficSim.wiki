@@ -9,7 +9,7 @@ Limit cars to roads so they don't go outside of road borders
 ## Phase 3[COMPLETE]:
 Implement collision time to prevent collisions with other cars
 
-## Phase 4[IN PROGRESS]:
+## Phase 4[COMPLETE]:
 Add traffic lights.
 
 ## Phase 5:
