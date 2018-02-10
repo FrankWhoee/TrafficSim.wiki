@@ -12,7 +12,7 @@ Implement collision time to prevent collisions with other cars
 ## Phase 4[COMPLETE]:
 Add traffic lights.
 
-## Phase 5:
+## Phase 5[IN PROGRESS]:
 Code life-like behaviours to cars to simulate traffic
 
 ## Phase 6:
